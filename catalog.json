@@ -1,0 +1,176 @@
+{
+ "freeOver": 800,
+ "delivery": {
+  "accra": {
+   "label": "Accra same day",
+   "fee": 25
+  },
+  "region": {
+   "label": "Other regions",
+   "fee": 45,
+   "note": "2 to 4 days"
+  }
+ },
+ "products": [
+  {
+   "id": "p1",
+   "name": "Kente Print Agbada Set",
+   "cat": "African wear",
+   "price": 420,
+   "emoji": "👘",
+   "color": "#e2a52c",
+   "tag": "New",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p2",
+   "name": "Ankara Wrap Dress",
+   "cat": "African wear",
+   "price": 260,
+   "emoji": "👗",
+   "color": "#b3261e",
+   "tag": "Best seller",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p3",
+   "name": "Dashiki Shirt",
+   "cat": "African wear",
+   "price": 180,
+   "emoji": "👔",
+   "color": "#0e3b2e",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p4",
+   "name": "Kaftan with Gold Trim",
+   "cat": "African wear",
+   "price": 340,
+   "emoji": "🥻",
+   "color": "#6b2d5c",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p5",
+   "name": "Linen Shirt",
+   "cat": "Clothing",
+   "price": 150,
+   "emoji": "👕",
+   "color": "#4a6fa5",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p6",
+   "name": "Utility Bomber Jacket",
+   "cat": "Clothing",
+   "price": 390,
+   "emoji": "🧥",
+   "color": "#3d3a35",
+   "tag": "New",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p7",
+   "name": "Everyday Tote",
+   "cat": "Clothing",
+   "price": 120,
+   "emoji": "👜",
+   "color": "#a0662c",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p8",
+   "name": "Straight-Leg Denim",
+   "cat": "Clothing",
+   "price": 230,
+   "emoji": "👖",
+   "color": "#27406b",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p9",
+   "name": "Beaded Waist Beads",
+   "cat": "Jewelry",
+   "price": 90,
+   "emoji": "📿",
+   "color": "#c97b2a",
+   "tag": "Handmade",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p10",
+   "name": "Brass Adinkra Ring",
+   "cat": "Jewelry",
+   "price": 110,
+   "emoji": "💍",
+   "color": "#8a6d1f",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p11",
+   "name": "Cowrie Shell Necklace",
+   "cat": "Jewelry",
+   "price": 130,
+   "emoji": "🐚",
+   "color": "#2f7d6d",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p12",
+   "name": "Gold Hoop Earrings",
+   "cat": "Jewelry",
+   "price": 95,
+   "emoji": "✨",
+   "color": "#c9971c",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p13",
+   "name": "Court Sneakers",
+   "cat": "Sneakers",
+   "price": 480,
+   "emoji": "👟",
+   "color": "#1d6f5c",
+   "tag": "Best seller",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p14",
+   "name": "Chunky Runner",
+   "cat": "Sneakers",
+   "price": 560,
+   "emoji": "👟",
+   "color": "#5a4fcf",
+   "tag": "New",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p15",
+   "name": "Leather Slides",
+   "cat": "Sneakers",
+   "price": 210,
+   "emoji": "🩴",
+   "color": "#7a3b1d",
+   "tag": "",
+   "tenantId": "main-store"
+  },
+  {
+   "id": "p16",
+   "name": "High-Top Canvas",
+   "cat": "Sneakers",
+   "price": 320,
+   "emoji": "👟",
+   "color": "#b3261e",
+   "tag": "",
+   "tenantId": "main-store"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# Adinkra & Co. storefront with Eganow payments and a no-code dashboard
+
+Node 18+ web service. Storefront at `/`, shop dashboard at `/dashboard.html`.
+
+## Setup (once)
+1. Copy `.env.example` to `.env`, fill every value (production Eganow credentials, a long random `SESSION_SECRET`, an `ADMIN_API_KEY` only you know).
+2. `npm install && node --env-file=.env server.js`
+3. Deploy on Render as a Web Service with a persistent disk; set `DB_PATH` (for example `/var/data/db.json`). Product photos are stored beside it.
+
+## Running the platform (no code)
+- **You (platform admin):** sign in at `/dashboard.html` with the admin key. Create a shop for each owner (name, email, temporary password), set delivery fees and the free-delivery level, set the platform payout account, and pay out platform earnings.
+- **Shop owners:** sign in with email and password. Add, edit, hide and delete products, upload photos, change stock, see paid orders with delivery address, move each order through Packed, Dispatched and Delivered, and set the payout account their sales are paid into.
+- Stock is reserved when a customer starts paying and released if the payment fails or expires. Sold-out items show as sold out.
+- `PLATFORM_FEE_PERCENT` is kept by the platform; set `AUTO_SETTLE=true` to pay shops automatically after each successful payment.
+
+## Docker
+
+Build the image:
+
+```bash
+docker build -t adinkra-store .
+```
+
+Run it locally with your environment values and persistent product data:
+
+```bash
+docker run --name adinkra-store \
+  -p 3000:3000 \
+  --env-file .env \
+  -v adinkra-data:/app/data \
+  adinkra-store
+```
+
+Open `http://127.0.0.1:3000/` for the storefront and `http://127.0.0.1:3000/dashboard.html` for product management.

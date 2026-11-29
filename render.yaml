@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: adinkra-store
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - {key: EGANOW_BASE_URL, sync: false}
+      - {key: EGANOW_USERNAME, sync: false}
+      - {key: EGANOW_PASSWORD, sync: false}
+      - {key: EGANOW_X_AUTH, sync: false}
+      - {key: COUNTRY_CODE, sync: false}
+      - {key: CURRENCY, sync: false}
+      - {key: LANGUAGE_ID, sync: false}
+      - {key: PUBLIC_URL, sync: false}
+      - {key: ADMIN_API_KEY, sync: false}
+      - {key: SESSION_SECRET, sync: false}
+      - {key: PLATFORM_FEE_PERCENT, sync: false}
+      - {key: AUTO_SETTLE, sync: false}
+      - {key: DB_PATH, sync: false}
